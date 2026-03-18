@@ -1,0 +1,29 @@
+## [ Visual Studio 관련 ]
+.vs/
+Debug/
+Release/
+x64/
+x86/
+[Oo]ut/
+Build/
+*.user
+*.aps
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.lastbuildstate
+
+## [ 컴파일 결과물 및 중간 파일 ]
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+
+## [ 기타 ]
+*.ipch/
+*.VC.db
+*.VC.opendb
